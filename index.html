@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="pt-BR">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; form-action 'none'; base-uri 'none'"
+  /><title>Waguri Studio · Demonstração</title>
+  <link rel="icon" href="assets/waguri-mark.svg" /><link
+    rel="stylesheet"
+    href="style.css"
+  />
+  <script defer src="app.js"></script>
+  <body class="light">
+    <aside>
+      <div class="brand">
+        <img src="assets/waguri-wordmark.svg" alt="Waguri" />
+        <span>Studio</span>
+      </div>
+      <nav aria-label="Visualização"></nav>
+      <button id="theme"></button>
+      <div class="user">
+        <b>MM</b>
+        <div>Matheus Mariath<small>Demonstração</small></div>
+      </div>
+    </aside>
+    <main>
+      <header>
+        <div>
+          <h1></h1>
+          <p id="summary" aria-live="polite"></p>
+        </div>
+        <button class="primary" id="add">＋ Criar conteúdo</button>
+      </header>
+      <section>
+        <div id="filters"></div>
+        <input
+          type="search"
+          aria-label="Buscar"
+          placeholder="Buscar conteúdo"
+        />
+      </section>
+      <div id="workspace"></div>
+      <footer>
+        <span>Dados fictícios · Alterações só nesta aba</span
+        ><a href="https://waguri.dev/">Desenvolvido por waguri.dev</a>
+      </footer>
+    </main>
+    <dialog aria-labelledby="title">
+      <form>
+        <h2 id="title"></h2>
+        <label
+          >Título<input
+            name="subject"
+            maxlength="64"
+            required
+            pattern=".*\S.*"
+            autofocus
+        /></label>
+        <label
+          >Formato<select name="extra">
+            <option>Carrossel</option>
+            <option>Reel</option>
+            <option>Stories</option>
+            <option>Post</option>
+          </select></label
+        >
+        <label>Status<select name="stage"></select></label>
+        <label
+          >Data de publicação<input
+            name="day"
+            type="date"
+            min="1000-01-01"
+            max="9999-12-31"
+            required
+        /></label>
+        <label
+          >Legenda<textarea name="notes" maxlength="1200" rows="3"></textarea>
+        </label>
+        <div class="actions">
+          <button type="button" id="cancel">Cancelar</button
+          ><button class="primary">Salvar</button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>
