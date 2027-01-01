@@ -426,3 +426,13 @@ label {
     width: 82px;
   }
 }
+
+footer .waguri-credit { display:inline-flex; gap:6px; align-items:center; color:inherit; font-size:12px; min-height:32px; white-space:nowrap }
+footer .waguri-credit img { margin:0; width:17px; height:19px; box-shadow:none; border-radius:0; cursor:pointer; filter:grayscale(1); }
+@media(prefers-color-scheme:dark){footer .waguri-credit img{filter:grayscale(1) brightness(1.95)}}
+@media(prefers-reduced-motion:no-preference){
+  button,a,.waguri-credit img { transition:background-color .22s ease,color .22s ease,border-color .22s ease,transform .26s ease,opacity .22s ease; }
+  .waguri-credit:hover img { transform:translateY(-2px) rotate(-6deg) }
+  @media(hover:hover){button:enabled:hover { filter:brightness(1.06); transform:translateY(-1px) }}
+}
+@media(max-width:540px){footer{flex-wrap:wrap;gap:8px}}
